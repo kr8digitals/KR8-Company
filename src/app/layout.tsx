@@ -51,11 +51,6 @@ export const metadata: Metadata = {
   },
   robots: { index: true, follow: true },
   alternates: { canonical: SITE_URL },
-  verification: {
-    other: {
-      'business-profile-verification': 'BfikUUic2YbN8Qjk_kkFqfH0wsozQvUl50I6SfALV58',
-    },
-  },
 };
 
 export const viewport: Viewport = {
@@ -92,6 +87,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   return (
     <html lang="en" data-theme="light" suppressHydrationWarning>
       <head>
+        {/* Business profile verification tag — must stay a literal <meta> in <head>. */}
+        <meta name="business-profile-verification" content="BfikUUic2YbN8Qjk_kkFqfH0wsozQvUl50I6SfALV58" />
         <script
           dangerouslySetInnerHTML={{
             __html: `try{var p=localStorage.getItem('kr8_theme_pref');var m;if(p==='light'||p==='dark'){m=p;}else{p='auto';var h=new Date().getHours();m=(h>=6&&h<18)?'light':'dark';}document.documentElement.setAttribute('data-theme',m);document.documentElement.setAttribute('data-theme-mode',p);document.documentElement.style.colorScheme=m;var tc=document.querySelector('meta[name="theme-color"]');if(tc)tc.setAttribute('content',m==='light'?'#f6f2fb':'#0a0614');}catch(e){}`,
