@@ -89,6 +89,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       <head>
         {/* Business profile verification tag — must stay a literal <meta> in <head>. */}
         <meta name="business-profile-verification" content="BfikUUic2YbN8Qjk_kkFqfH0wsozQvUl50I6SfALV58" />
+        {/* Facebook domain verification — keep in the server-rendered <head>. */}
+        <meta name="facebook-domain-verification" content="9wjlpx1bwepws3ik8bobwd95palp8x" />
         <script
           dangerouslySetInnerHTML={{
             __html: `try{var p=localStorage.getItem('kr8_theme_pref');var m;if(p==='light'||p==='dark'){m=p;}else{p='auto';var h=new Date().getHours();m=(h>=6&&h<18)?'light':'dark';}document.documentElement.setAttribute('data-theme',m);document.documentElement.setAttribute('data-theme-mode',p);document.documentElement.style.colorScheme=m;var tc=document.querySelector('meta[name="theme-color"]');if(tc)tc.setAttribute('content',m==='light'?'#f6f2fb':'#0a0614');}catch(e){}`,
